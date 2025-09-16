@@ -1,0 +1,12 @@
+testweb.razesteer.com {
+    handle_path /api/* {
+        reverse_proxy backend:5000
+    }
+
+    handle {
+        reverse_proxy frontend:80
+    }
+
+    tls m.haider2306@gmail.com
+}
+
